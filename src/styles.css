@@ -72,6 +72,8 @@ th { color: var(--muted); }
 .outline-view li { padding: .45rem; }
 .outline-view a { color: var(--rust); }
 .export-bar { margin-top: auto; position: sticky; bottom: 0; background: var(--cream); border-top: 2px solid var(--navy); padding: .75rem 0; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+/* Map and outline content fades out as it scrolls under the pinned export bar instead of being cut off at its edge. */
+.export-bar::before { content: ''; position: absolute; left: 0; right: 0; bottom: calc(100% + 2px); height: 1rem; background: linear-gradient(to bottom, rgb(243 239 228 / 0), var(--cream)); pointer-events: none; }
 .export-bar p { margin: 0; font-size: .78rem; color: var(--muted); }
 .export-bar > div { display: flex; align-items: center; gap: 1rem; }
 .check { display: flex; align-items: center; gap: .35rem; margin: 0; white-space: nowrap; }

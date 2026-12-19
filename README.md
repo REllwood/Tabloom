@@ -11,7 +11,7 @@
 
 </div>
 
-Research leaves you with a window full of tabs you're scared to close. Tabloom groups them into a small map of clusters, tells you in plain language why each tab landed where it did, and lets you rename clusters, add notes and export the whole thing as an outline.
+Research leaves you with a window full of tabs you are scared to close. Tabloom groups them into a small map of clusters, tells you in plain language why each tab landed where it did, and lets you rename clusters, add notes and export the whole thing as an outline.
 
 ## What it does
 
@@ -31,7 +31,7 @@ cd Tabloom
 npm start
 ```
 
-Open http://127.0.0.1:4174 and press **Use synthetic fixture** to load a sample research session. The same sample is in [`fixtures/selected-tabs.json`](fixtures/selected-tabs.json) if you'd rather try **Choose JSON file**.
+Open http://127.0.0.1:4174 and press **Use synthetic fixture** to load a sample research session. The same sample is in [`fixtures/selected-tabs.json`](fixtures/selected-tabs.json) if you would rather try **Choose JSON file**.
 
 ## Status
 
